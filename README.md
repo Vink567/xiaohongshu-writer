@@ -37,13 +37,13 @@
 **macOS / Linux：**
 ```bash
 cd ~/.claude/skills/
-git clone https://github.com/<your-username>/xiaohongshu-writer.git
+git clone https://github.com/Vink567/xiaohongshu-writer.git
 ```
 
 **Windows：**
 ```bash
 cd %USERPROFILE%\.claude\skills\
-git clone https://github.com/<your-username>/xiaohongshu-writer.git
+git clone https://github.com/Vink567/xiaohongshu-writer.git
 ```
 
 ## 用法
